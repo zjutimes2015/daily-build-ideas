@@ -6,13 +6,13 @@ One build idea a day for indie hackers and Micro-SaaS founders: the idea, why no
 
 | Date | Idea | EN | ZH |
 | --- | --- | --- | --- |
+| 2026-12-12 | CodeStage — one code file is one animated scene with sound | [en/2026/2026-12-12.md](en/2026/2026-12-12.md) | [zh/2026/2026-12-12.md](zh/2026/2026-12-12.md) |
 | 2026-12-11 | ResolverWatch — know the day a resolver goes dark in your country | [en/2026/2026-12-11.md](en/2026/2026-12-11.md) | [zh/2026/2026-12-11.md](zh/2026/2026-12-11.md) |
 | 2026-12-10 | SpeakerSplit — accurate transcript, clear speakers | [en/2026/2026-12-10.md](en/2026/2026-12-10.md) | [zh/2026/2026-12-10.md](zh/2026/2026-12-10.md) |
 | 2026-12-09 | TierShift — tier the cold data before the hike | [en/2026/2026-12-09.md](en/2026/2026-12-09.md) | [zh/2026/2026-12-09.md](zh/2026/2026-12-09.md) |
 | 2026-12-07 | BreachLetter — breach happens, users notified in an afternoon | [en/2026/2026-12-07.md](en/2026/2026-12-07.md) | [zh/2026/2026-12-07.md](zh/2026/2026-12-07.md) |
 | 2026-12-06 | FlowShelf — process in, folder out, agent runs it | [en/2026/2026-12-06.md](en/2026/2026-12-06.md) | [zh/2026/2026-12-06.md](zh/2026/2026-12-06.md) |
 | 2026-12-05 | VaultDoc — documents stay home, answers cite sources | [en/2026/2026-12-05.md](en/2026/2026-12-05.md) | [zh/2026/2026-12-05.md](zh/2026/2026-12-05.md) |
-| 2026-12-04 | PartForge — say it, get a part you can print | [en/2026/2026-12-04.md](en/2026/2026-12-04.md) | [zh/2026/2026-12-04.md](zh/2026/2026-12-04.md) |
 
 ## How It Works
 
