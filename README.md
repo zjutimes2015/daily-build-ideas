@@ -6,13 +6,13 @@ One build idea a day for indie hackers and Micro-SaaS founders: the idea, why no
 
 | Date | Idea | EN | ZH |
 | --- | --- | --- | --- |
+| 2026-12-22 | SkillGate — vet agent skills before you install them | [en/2026/2026-12-22.md](en/2026/2026-12-22.md) | [zh/2026/2026-12-22.md](zh/2026/2026-12-22.md) |
 | 2026-12-21 | ClauseGate — catch exclusionary licenses in your dependencies | [en/2026/2026-12-21.md](en/2026/2026-12-21.md) | [zh/2026/2026-12-21.md](zh/2026/2026-12-21.md) |
 | 2026-12-18 | NanoRoute — small model first, frontier only when needed | [en/2026/2026-12-18.md](en/2026/2026-12-18.md) | [zh/2026/2026-12-18.md](zh/2026/2026-12-18.md) |
 | 2026-12-17 | AttestMap — check before you unlock: will your banking app still work? | [en/2026/2026-12-17.md](en/2026/2026-12-17.md) | [zh/2026/2026-12-17.md](zh/2026/2026-12-17.md) |
 | 2026-12-16 | NativeCheck — audit first, then decide whether to leave Electron | [en/2026/2026-12-16.md](en/2026/2026-12-16.md) | [zh/2026/2026-12-16.md](zh/2026/2026-12-16.md) |
 | 2026-12-15 | DeskGate — desktop agents pass the gate before they act | [en/2026/2026-12-15.md](en/2026/2026-12-15.md) | [zh/2026/2026-12-15.md](zh/2026/2026-12-15.md) |
 | 2026-12-14 | WeightPort — verify the weights before you download them | [en/2026/2026-12-14.md](en/2026/2026-12-14.md) | [zh/2026/2026-12-14.md](zh/2026/2026-12-14.md) |
-| 2026-12-13 | PaperProof — check your paper before someone else does | [en/2026/2026-12-13.md](en/2026/2026-12-13.md) | [zh/2026/2026-12-13.md](zh/2026/2026-12-13.md) |
 
 ## How It Works
 
